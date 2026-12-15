@@ -1,0 +1,12 @@
+# Reference / scratch videos (excluded per user request)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
